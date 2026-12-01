@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Login</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!--  -->
+
+
+    <!-- Main Container -->
+    <div class="min-h-screen flex items-center justify-center bg-[#F5F0E9] p-5">
+
+        <!-- Login Card -->
+        <div class="bg-white w-full max-w-md p-8 rounded-2xl shadow-lg">
+
+            <!-- Logo -->
+            <div class="text-center mb-8">
+
+                <h1 class="text-3xl font-bold text-[#173F35]">
+                    BookNest
+                </h1>
+
+                <p class="text-gray-500 mt-2">
+                    Your journey into books starts here.
+                </p>
+
+            </div>
+
+            <!-- Login Heading -->
+            <div class="mb-6">
+
+                <h2 class="text-2xl font-bold text-[#292D2B]">
+                    Welcome Back!
+                </h2>
+
+                <p class="text-gray-500 mt-2">
+                    Please login to your account.
+                </p>
+
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm">
+
+                <!-- Email -->
+                <div class="mb-5">
+
+                    <label for="email"
+                        class="block font-medium mb-2 text-[#292D2B]">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-[#173F35]"
+                        required
+                    >
+
+                </div>
+
+                <!-- Password -->
+                <div class="mb-5">
+
+                    <label for="password"
+                        class="block font-medium mb-2 text-[#292D2B]">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-[#173F35]"
+                        required
+                    >
+
+                </div>
+
+                <!-- Remember Me -->
+                <div class="flex justify-between items-center mb-6">
+
+                    <label class="flex items-center gap-2 text-sm">
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
+
+                    <a href="#" class="text-[#173F35] text-sm">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <!-- Login Button -->
+                <button
+                    type="submit"
+                    class="w-full bg-[#173F35] text-white p-3 rounded-lg font-bold hover:bg-[#C69C6D] transition">
+               
+
+
+                    Login
+                </button >
+
+            </form>
+
+            <!-- Footer -->
+            <p class="text-center text-gray-500 text-sm mt-8">
+                © 2026 BookNest. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

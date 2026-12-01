@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Books | BookNest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#F5F0E6] text-[#3E3028]">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm px-8 py-5 flex justify-between items-center">
+
+        <h1 class="text-2xl font-bold text-[#795548]">
+            BookNest
+        </h1>
+
+        <div class="flex gap-8 font-medium">
+            <a href="home.html" class="hover:text-[#A47551]">Home</a>
+            <a href="books.html" class="text-[#A47551]">Books</a>
+            <a href="about.html" class="hover:text-[#A47551]">About</a>
+            <a href="cart.html" class="hover:text-[#A47551]">Cart</a>
+            <a href="detail.html" class="hover:text-[#A47551]">Detail</a>
+        </div>
+
+        <a href="login.html"
+            class="bg-[#795548] text-white px-6 py-2 rounded-lg hover:bg-[#5D4037]">
+            Login
+        </a>
+
+    </nav>
+
+    <!-- Header -->
+    <section class="text-center py-14">
+
+        <h2 class="text-4xl font-bold mb-4">
+            Explore Our Books
+        </h2>
+
+        <p class="text-gray-600">
+            Discover your next favorite book and start reading today.
+        </p>
+
+    </section>
+
+    <!-- Search -->
+    <section class="max-w-4xl mx-auto px-6 mb-10">
+
+        <input
+            type="text"
+            placeholder="Search books by title or author..."
+            class="w-full p-4 rounded-xl border border-gray-300 outline-none focus:border-[#795548]"
+        >
+
+    </section>
+
+    <!-- Categories -->
+    <section class="flex justify-center flex-wrap gap-4 mb-12 px-5">
+
+        <button class="bg-[#795548] text-white px-6 py-2 rounded-full">
+            All Books
+        </button>
+
+        <button class="bg-white px-6 py-2 rounded-full hover:bg-[#E8DCCB]">
+            Fiction
+        </button>
+
+        <button class="bg-white px-6 py-2 rounded-full hover:bg-[#E8DCCB]">
+            Technology
+        </button>
+
+        <button class="bg-white px-6 py-2 rounded-full hover:bg-[#E8DCCB]">
+            Business
+        </button>
+
+        <button class="bg-white px-6 py-2 rounded-full hover:bg-[#E8DCCB]">
+            Education
+        </button>
+
+    </section>
+
+    <!-- Books -->
+    <section class="max-w-7xl mx-auto px-8 pb-16">
+
+        <div class="flex justify-between items-center mb-8">
+
+            <h2 class="text-2xl font-bold">
+                Popular Books
+            </h2>
+
+            <p class="text-gray-500">
+                Showing 6 books
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Book 1 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Fiction</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        The Great Adventure
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By John Smith
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$15.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg hover:bg-[#5D4037]">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Book 2 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Technology</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Learn Programming
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By David Miller
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$20.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Book 3 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Business</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Think and Grow Rich
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By Napoleon Hill
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$18.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Book 4 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Education</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        The Power of Learning
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By Robert Green
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$12.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Book 5 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Fiction</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        The Secret Garden
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By Frances Hodgson
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$16.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Book 6 -->
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-5">
+                    <span class="text-sm text-[#A47551]">Technology</span>
+
+                    <h3 class="text-xl font-bold mt-2">
+                        Introduction to AI
+                    </h3>
+
+                    <p class="text-gray-500 mt-1">
+                        By Alex Johnson
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+                        <span class="font-bold text-[#795548]">$25.00</span>
+
+                        <a href="details.html"
+                            class="bg-[#795548] text-white px-4 py-2 rounded-lg">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#3E3028] text-white text-center py-6">
+
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

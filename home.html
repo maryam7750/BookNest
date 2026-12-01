@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Home</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#F5F0E6]">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm">
+
+        <nav class="max-w-7xl mx-auto flex justify-between items-center p-5">
+
+            <h1 class="text-3xl font-bold text-[#173F35]">
+                BookNest.
+            </h1>
+
+            <div class="hidden md:flex gap-8 text-[#292D2B]">
+                <a href="home.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="detail.html">Detail</a>
+                <a href="cart.html">Cart</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+
+                <a href="cart.html"
+                    class="text-[#173F35] font-semibold">
+                    Cart
+                </a>
+
+                <a href="login.html"
+                    class="bg-[#173F35] text-white px-5 py-2 rounded-lg hover:bg-[#C69C6D]">
+                    Logout
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+
+                <p class="text-[#C69C6D] font-bold mb-4">
+                    WELCOME TO BOOKNEST
+                </p>
+
+                <h2 class="text-5xl font-bold text-[#173F35] leading-tight mb-6">
+                    Discover Your Next Favorite Book
+                </h2>
+
+                <p class="text-gray-600 text-lg mb-8">
+                    Explore a world of knowledge, imagination
+                    and inspiration. Find your next great read.
+                </p>
+
+                <a href="books.html"
+                    class="bg-[#173F35] text-white px-8 py-3 rounded-lg hover:bg-[#C69C6D]">
+                    Explore Books
+                </a>
+
+            </div>
+
+            <div>
+                <img
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800"
+                    alt="Beautiful library"
+                    class="rounded-2xl shadow-xl w-full h-80 object-cover">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="max-w-7xl mx-auto px-6 py-12">
+
+        <h2 class="text-3xl font-bold text-[#173F35] mb-8">
+            Explore Categories
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+            <div class="bg-white p-8 rounded-xl text-center shadow-sm">
+                <h3 class="font-bold text-[#173F35]">
+                    Programming
+                </h3>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl text-center shadow-sm">
+                <h3 class="font-bold text-[#173F35]">
+                    Business
+                </h3>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl text-center shadow-sm">
+                <h3 class="font-bold text-[#173F35]">
+                    Science
+                </h3>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl text-center shadow-sm">
+                <h3 class="font-bold text-[#173F35]">
+                    Literature
+                </h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Books -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+
+        <div class="flex justify-between items-center mb-8">
+
+            <h2 class="text-3xl font-bold text-[#173F35]">
+                Featured Books
+            </h2>
+
+            <a href="books.html"
+                class="text-[#C69C6D] font-bold">
+                View All
+            </a>
+
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Book 1 -->
+            <div class="bg-white p-4 rounded-xl shadow-sm">
+
+                <img
+                    src="https://bpbonline.com/cdn/shop/products/9789389845143.jpg?v=1755670100&width=713"
+                    alt="JavaScript book"
+                    class="w-full h-56 object-cover rounded-lg">
+
+                <h3 class="font-bold mt-4 text-[#173F35]">
+                    JavaScript Basics
+                </h3>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Programming
+                </p>
+
+                <p class="text-[#C69C6D] font-bold mt-3">
+                    $15.00
+                </p>
+
+            </div>
+
+            <!-- Book 2 -->
+            <div class="bg-white p-4 rounded-xl shadow-sm">
+
+                <img
+                    src="https://images-platform.99static.com/8Zk2YcZ6rtiRaIAcWdb6uFbiUlo=/133x133:1200x1200/500x500/top/smart/99designs-contests-attachments/146/146283/attachment_146283213"
+                    alt="Python book"
+                    class="w-full h-56 object-cover rounded-lg">
+
+                <h3 class="font-bold mt-4 text-[#173F35]">
+                    Python for Beginners
+                </h3>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Programming
+                </p>
+
+                <p class="text-[#C69C6D] font-bold mt-3">
+                    $20.00
+                </p>
+
+            </div>
+
+            <!-- Book 3 -->
+            <div class="bg-white p-4 rounded-xl shadow-sm">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-YLiKB5mxzXIFzo7QWLioNJPTx6Ebay1M1ErnjBXniQ&s=10"
+                    alt="Business book"
+                    class="w-full h-56 object-cover rounded-lg">
+
+                <h3 class="font-bold mt-4 text-[#173F35]">
+                    Business Success
+                </h3>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Business
+                </p>
+
+                <p class="text-[#C69C6D] font-bold mt-3">
+                    $18.00
+                </p>
+
+            </div>
+
+            <!-- Book 4 -->
+            <div class="bg-white p-4 rounded-xl shadow-sm">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTpQdjcqc-7AuyAqWr28_gCeMI5trGd3A4nNy9gxY5RA&s=10"
+                    alt="Science book"
+                    class="w-full h-56 object-cover rounded-lg">
+
+                <h3 class="font-bold mt-4 text-[#173F35]">
+                    Introduction to Science
+                </h3>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Science
+                </p>
+
+                <p class="text-[#C69C6D] font-bold mt-3">
+                    $12.00
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#173F35] text-white text-center p-8">
+
+        <h2 class="text-2xl font-bold mb-3">
+            BookNest.
+        </h2>
+
+        <p class="text-gray-300">
+            Discover. Read. Grow.
+        </p>
+
+        <p class="text-sm mt-5">
+            © 2026 BookNest. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

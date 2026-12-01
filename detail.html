@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Details | BookNest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#F5F0E6] text-[#292D2B]">
+
+    <!-- Navbar -->
+    <header class="bg-[#173F35] text-white shadow-sm">
+
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold">
+                BookNest.
+            </h1>
+
+            <div class="hidden md:flex gap-8 items-center">
+
+                <a href="home.html" class="hover:text-[#C69C6D]">Home</a>
+                <a href="books.html" class="hover:text-[#C69C6D]">Books</a>
+                <a href="about.html" class="hover:text-[#C69C6D]">About</a>
+                <a href="detail.html" class="hover:text-[#C69C6D]">Detail</a>
+                <a href="cart.html" class="hover:text-[#C69C6D]">Cart</a>
+                
+
+            </div>
+
+            <a href="login.html"
+                class="bg-[#C69C6D] text-white px-5 py-2 rounded-lg hover:bg-white hover:text-[#173F35]">
+                Logout
+            </a>
+            
+
+        </nav>
+
+    </header>
+
+
+    <!-- Book Details -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center bg-white p-6 md:p-10 rounded-2xl shadow-sm">
+
+            <!-- Book Image -->
+            <div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600"
+                    alt="JavaScript book cover"
+                    class="w-full h-[450px] object-cover rounded-xl">
+
+            </div>
+
+
+            <!-- Book Information -->
+            <div>
+
+                <p class="text-[#C69C6D] font-semibold mb-3">
+                    Programming
+                </p>
+
+                <h2 class="text-4xl font-bold text-[#173F35] mb-4">
+                    JavaScript Basics
+                </h2>
+
+                <p class="text-gray-500 mb-5">
+                    By John Smith
+                </p>
+
+                <p class="text-gray-600 leading-7 mb-6">
+                    Learn the fundamentals of JavaScript programming.
+                    This book introduces variables, functions, objects,
+                    arrays, and modern JavaScript concepts for beginners.
+                </p>
+
+                <h3 class="text-3xl font-bold text-[#173F35] mb-6">
+                    $15.00
+                </h3>
+
+                <p class="mb-3">
+                    <strong>Availability:</strong>
+                    <span class="text-green-600">In Stock</span>
+                </p>
+
+                <p class="mb-8">
+                    <strong>Language:</strong> English
+                </p>
+
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-4">
+
+                    <button
+                        onclick="addToCart()"
+                        class="bg-[#173F35] text-white px-8 py-3 rounded-lg hover:bg-[#C69C6D] transition">
+                        Add to Cart
+                    </button>
+
+                    <a href="books.html"
+                        class="border border-[#173F35] text-[#173F35] px-8 py-3 rounded-lg hover:bg-[#173F35] hover:text-white transition">
+                        Back to Books
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#173F35] text-white text-center py-8">
+
+        <h2 class="text-2xl font-bold mb-3">
+            BookNest.
+        </h2>
+
+        <p class="text-gray-300">
+            Discover. Read. Grow.
+        </p>
+
+        <p class="text-sm mt-4">
+            © 2026 BookNest. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
